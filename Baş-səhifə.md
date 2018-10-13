@@ -1,3 +1,8 @@
+## **Entware qurulumu**
+
+* **Daxili yaddaşa qurulması**
+* **Xarici yaddaşa qurulması**
+
 ## **Əngəlləmə (ipset və dnsmasq)**
 
 * **Windows telemetriyasının əngəllənməsi**
